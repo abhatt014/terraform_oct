@@ -1,0 +1,149 @@
+2026-07-04T11:33:51.163+0530 [INFO]  Terraform version: 1.15.6
+2026-07-04T11:33:51.165+0530 [DEBUG] using github.com/hashicorp/go-tfe v1.105.0
+2026-07-04T11:33:51.165+0530 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-07-04T11:33:51.165+0530 [DEBUG] using github.com/hashicorp/terraform-svchost v0.2.1
+2026-07-04T11:33:51.165+0530 [DEBUG] using github.com/zclconf/go-cty v1.18.0
+2026-07-04T11:33:51.165+0530 [INFO]  Go runtime version: go1.25.10
+2026-07-04T11:33:51.165+0530 [INFO]  CLI args: []string{"terraform", "init"}
+2026-07-04T11:33:51.166+0530 [DEBUG] Attempting to open CLI config file: /home/student/.terraformrc
+2026-07-04T11:33:51.166+0530 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-07-04T11:33:51.166+0530 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-07-04T11:33:51.166+0530 [DEBUG] ignoring non-existing provider search directory /home/student/.terraform.d/plugins
+2026-07-04T11:33:51.166+0530 [DEBUG] ignoring non-existing provider search directory /home/student/.local/share/terraform/plugins
+2026-07-04T11:33:51.167+0530 [DEBUG] ignoring non-existing provider search directory /usr/local/share/terraform/plugins
+2026-07-04T11:33:51.167+0530 [DEBUG] ignoring non-existing provider search directory /usr/share/terraform/plugins
+2026-07-04T11:33:51.171+0530 [INFO]  CLI command args: []string{"init"}
+2026-07-04T11:33:51.196+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:33:51.197+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:33:51.198+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:33:51.200+0530 [DEBUG] Starting graph walk: walkInit
+2026-07-04T11:33:51.207+0530 [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2026-07-04T11:33:52.234+0530 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2026-07-04T11:33:59.705+0530 [DEBUG] checking for provisioner in "."
+2026-07-04T11:33:59.755+0530 [DEBUG] checking for provisioner in "/usr/bin"
+2026-07-04T11:34:03.901+0530 [INFO]  Terraform version: 1.15.6
+2026-07-04T11:34:03.902+0530 [DEBUG] using github.com/hashicorp/go-tfe v1.105.0
+2026-07-04T11:34:03.902+0530 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-07-04T11:34:03.903+0530 [DEBUG] using github.com/hashicorp/terraform-svchost v0.2.1
+2026-07-04T11:34:03.903+0530 [DEBUG] using github.com/zclconf/go-cty v1.18.0
+2026-07-04T11:34:03.903+0530 [INFO]  Go runtime version: go1.25.10
+2026-07-04T11:34:03.903+0530 [INFO]  CLI args: []string{"terraform", "plan"}
+2026-07-04T11:34:03.903+0530 [DEBUG] Attempting to open CLI config file: /home/student/.terraformrc
+2026-07-04T11:34:03.903+0530 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-07-04T11:34:03.904+0530 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-07-04T11:34:03.904+0530 [DEBUG] ignoring non-existing provider search directory /home/student/.terraform.d/plugins
+2026-07-04T11:34:03.904+0530 [DEBUG] ignoring non-existing provider search directory /home/student/.local/share/terraform/plugins
+2026-07-04T11:34:03.904+0530 [DEBUG] ignoring non-existing provider search directory /usr/local/share/terraform/plugins
+2026-07-04T11:34:03.904+0530 [DEBUG] ignoring non-existing provider search directory /usr/share/terraform/plugins
+2026-07-04T11:34:03.905+0530 [INFO]  CLI command args: []string{"plan"}
+2026-07-04T11:34:05.818+0530 [DEBUG] checking for provisioner in "."
+2026-07-04T11:34:05.832+0530 [DEBUG] checking for provisioner in "/usr/bin"
+2026-07-04T11:34:05.835+0530 [INFO]  backend/local: starting Plan operation
+2026-07-04T11:34:05.842+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:34:05.843+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:34:05.843+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:34:05.843+0530 [DEBUG] Starting graph walk: walkInit
+2026-07-04T11:34:05.846+0530 [DEBUG] created provider logger: level=debug
+2026-07-04T11:34:05.846+0530 [INFO]  provider: configuring client automatic mTLS
+2026-07-04T11:34:05.864+0530 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5"]
+2026-07-04T11:34:05.865+0530 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5 pid=19121
+2026-07-04T11:34:05.866+0530 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5
+2026-07-04T11:34:06.435+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.50.0 (go1.26.3)...
+2026-07-04T11:34:06.436+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-07-04T11:34:06.437+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-07-04T11:34:06.762+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-07-04T11:34:06.763+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-07-04T11:34:06.775+0530 [INFO]  provider.terraform-provider-aws_v6.50.0_x5: configuring server automatic mTLS: timestamp="2026-07-04T11:34:06.774+0530"
+2026-07-04T11:34:06.793+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: plugin address: address=/tmp/plugin2967392804 network=unix timestamp="2026-07-04T11:34:06.790+0530"
+2026-07-04T11:34:06.795+0530 [DEBUG] provider: using plugin: version=5
+2026-07-04T11:34:10.421+0530 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-07-04T11:34:10.435+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5 id=19121
+2026-07-04T11:34:10.435+0530 [DEBUG] provider: plugin exited
+2026-07-04T11:34:10.448+0530 [DEBUG] Building and walking validate graph
+2026-07-04T11:34:10.459+0530 [DEBUG] pruning unused provider["registry.terraform.io/hashicorp/aws"]
+2026-07-04T11:34:10.462+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:34:10.463+0530 [DEBUG] ReferenceTransformer: "output.multiaz (expand)" references: [local.enable_multi_az (expand)]
+2026-07-04T11:34:10.463+0530 [DEBUG] ReferenceTransformer: "output.db_class_name (expand)" references: [local.db_instance_class (expand)]
+2026-07-04T11:34:10.463+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:34:10.463+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:34:10.464+0530 [DEBUG] Starting graph walk: walkValidate
+2026-07-04T11:34:10.478+0530 [INFO]  backend/local: plan calling Plan
+2026-07-04T11:34:10.480+0530 [DEBUG] Building and walking plan graph for NormalMode
+2026-07-04T11:34:10.485+0530 [DEBUG] pruning unused provider["registry.terraform.io/hashicorp/aws"]
+2026-07-04T11:34:10.485+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:34:10.485+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:34:10.486+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:34:10.486+0530 [DEBUG] ReferenceTransformer: "output.db_class_name (expand)" references: [local.db_instance_class (expand)]
+2026-07-04T11:34:10.486+0530 [DEBUG] ReferenceTransformer: "output.multiaz (expand)" references: [local.enable_multi_az (expand)]
+2026-07-04T11:34:10.487+0530 [DEBUG] Starting graph walk: walkPlan
+2026-07-04T11:34:10.495+0530 [DEBUG] building apply graph to check for errors
+2026-07-04T11:34:10.497+0530 [DEBUG] pruning unused provider["registry.terraform.io/hashicorp/aws"]
+2026-07-04T11:34:10.497+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:34:10.498+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:34:10.498+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:34:10.498+0530 [DEBUG] ReferenceTransformer: "output.db_class_name (expand)" references: [local.db_instance_class (expand)]
+2026-07-04T11:34:10.499+0530 [DEBUG] ReferenceTransformer: "output.multiaz (expand)" references: [local.enable_multi_az (expand)]
+2026-07-04T11:34:10.500+0530 [INFO]  backend/local: plan operation completed
+2026-07-04T11:34:34.977+0530 [INFO]  Terraform version: 1.15.6
+2026-07-04T11:34:34.978+0530 [DEBUG] using github.com/hashicorp/go-tfe v1.105.0
+2026-07-04T11:34:34.978+0530 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-07-04T11:34:34.978+0530 [DEBUG] using github.com/hashicorp/terraform-svchost v0.2.1
+2026-07-04T11:34:34.979+0530 [DEBUG] using github.com/zclconf/go-cty v1.18.0
+2026-07-04T11:34:34.979+0530 [INFO]  Go runtime version: go1.25.10
+2026-07-04T11:34:34.979+0530 [INFO]  CLI args: []string{"terraform", "plan"}
+2026-07-04T11:34:34.979+0530 [DEBUG] Attempting to open CLI config file: /home/student/.terraformrc
+2026-07-04T11:34:34.979+0530 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-07-04T11:34:34.979+0530 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-07-04T11:34:34.980+0530 [DEBUG] ignoring non-existing provider search directory /home/student/.terraform.d/plugins
+2026-07-04T11:34:34.980+0530 [DEBUG] ignoring non-existing provider search directory /home/student/.local/share/terraform/plugins
+2026-07-04T11:34:34.980+0530 [DEBUG] ignoring non-existing provider search directory /usr/local/share/terraform/plugins
+2026-07-04T11:34:34.980+0530 [DEBUG] ignoring non-existing provider search directory /usr/share/terraform/plugins
+2026-07-04T11:34:34.982+0530 [INFO]  CLI command args: []string{"plan"}
+2026-07-04T11:34:37.746+0530 [DEBUG] checking for provisioner in "."
+2026-07-04T11:34:37.759+0530 [DEBUG] checking for provisioner in "/usr/bin"
+2026-07-04T11:34:37.763+0530 [INFO]  backend/local: starting Plan operation
+2026-07-04T11:34:37.776+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:34:37.776+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:34:37.776+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:34:37.777+0530 [DEBUG] Starting graph walk: walkInit
+2026-07-04T11:34:37.782+0530 [DEBUG] created provider logger: level=debug
+2026-07-04T11:34:37.782+0530 [INFO]  provider: configuring client automatic mTLS
+2026-07-04T11:34:37.803+0530 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5"]
+2026-07-04T11:34:37.806+0530 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5 pid=19197
+2026-07-04T11:34:37.806+0530 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5
+2026-07-04T11:34:38.509+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.50.0 (go1.26.3)...
+2026-07-04T11:34:38.510+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-07-04T11:34:38.513+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-07-04T11:34:38.847+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-07-04T11:34:38.847+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-07-04T11:34:38.861+0530 [INFO]  provider.terraform-provider-aws_v6.50.0_x5: configuring server automatic mTLS: timestamp="2026-07-04T11:34:38.859+0530"
+2026-07-04T11:34:38.882+0530 [DEBUG] provider: using plugin: version=5
+2026-07-04T11:34:38.883+0530 [DEBUG] provider.terraform-provider-aws_v6.50.0_x5: plugin address: address=/tmp/plugin812386412 network=unix timestamp="2026-07-04T11:34:38.881+0530"
+2026-07-04T11:35:58.332+0530 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.50.0/linux_amd64/terraform-provider-aws_v6.50.0_x5 id=19197
+2026-07-04T11:35:58.396+0530 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Canceled desc = context canceled"
+2026-07-04T11:35:58.418+0530 [DEBUG] provider: plugin exited
+2026-07-04T11:35:58.509+0530 [DEBUG] Building and walking validate graph
+2026-07-04T11:35:58.542+0530 [DEBUG] pruning unused provider["registry.terraform.io/hashicorp/aws"]
+2026-07-04T11:35:58.549+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:35:58.555+0530 [DEBUG] ReferenceTransformer: "output.db_class_name (expand)" references: [local.db_instance_class (expand)]
+2026-07-04T11:35:58.558+0530 [DEBUG] ReferenceTransformer: "output.multiaz (expand)" references: [local.enable_multi_az (expand)]
+2026-07-04T11:35:58.561+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:35:58.563+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:35:58.573+0530 [DEBUG] Starting graph walk: walkValidate
+2026-07-04T11:35:58.620+0530 [INFO]  backend/local: plan calling Plan
+2026-07-04T11:35:58.626+0530 [DEBUG] Building and walking plan graph for NormalMode
+2026-07-04T11:35:58.635+0530 [DEBUG] pruning unused provider["registry.terraform.io/hashicorp/aws"]
+2026-07-04T11:35:58.635+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:35:58.635+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:35:58.636+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:35:58.636+0530 [DEBUG] ReferenceTransformer: "output.db_class_name (expand)" references: [local.db_instance_class (expand)]
+2026-07-04T11:35:58.636+0530 [DEBUG] ReferenceTransformer: "output.multiaz (expand)" references: [local.enable_multi_az (expand)]
+2026-07-04T11:35:58.637+0530 [DEBUG] Starting graph walk: walkPlan
+2026-07-04T11:35:58.647+0530 [DEBUG] building apply graph to check for errors
+2026-07-04T11:35:58.650+0530 [DEBUG] pruning unused provider["registry.terraform.io/hashicorp/aws"]
+2026-07-04T11:35:58.651+0530 [DEBUG] ReferenceTransformer: "output.db_class_name (expand)" references: [local.db_instance_class (expand)]
+2026-07-04T11:35:58.651+0530 [DEBUG] ReferenceTransformer: "output.multiaz (expand)" references: [local.enable_multi_az (expand)]
+2026-07-04T11:35:58.651+0530 [DEBUG] ReferenceTransformer: "var.is_prod" references: []
+2026-07-04T11:35:58.651+0530 [DEBUG] ReferenceTransformer: "local.enable_multi_az (expand)" references: [var.is_prod]
+2026-07-04T11:35:58.651+0530 [DEBUG] ReferenceTransformer: "local.db_instance_class (expand)" references: [var.is_prod]
+2026-07-04T11:35:58.653+0530 [INFO]  backend/local: plan operation completed
