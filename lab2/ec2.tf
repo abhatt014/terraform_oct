@@ -63,6 +63,7 @@ resource "aws_instance" "my_first_server" {
   instance_type = var.instance_type
   key_name      = aws_key_pair.terraform_key_pair.key_name
   security_groups = [aws_security_group.allow_ssh_http.name]
+  user_data = file("scripts/install.sh")
 # 5- storage 10gb gp3
     root_block_device {
         volume_size = 10
